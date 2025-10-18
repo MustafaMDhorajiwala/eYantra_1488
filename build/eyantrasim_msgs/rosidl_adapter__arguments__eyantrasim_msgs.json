@@ -1,0 +1,13 @@
+{
+  "package_name": "eyantrasim_msgs",
+  "non_idl_tuples": [
+    "/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/eyantrasim_msgs:msg/Color.msg",
+    "/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/eyantrasim_msgs:msg/Pose.msg",
+    "/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/eyantrasim_msgs:action/RotateAbsolute.action",
+    "/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/eyantrasim_msgs:srv/Kill.srv",
+    "/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/eyantrasim_msgs:srv/SetPen.srv",
+    "/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/eyantrasim_msgs:srv/Spawn.srv",
+    "/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/eyantrasim_msgs:srv/TeleportAbsolute.srv",
+    "/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/eyantrasim_msgs:srv/TeleportRelative.srv"
+  ]
+}

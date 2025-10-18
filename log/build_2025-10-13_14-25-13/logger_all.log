@@ -1,0 +1,450 @@
+[0.275s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.276s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7c2a004121d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7c2a00411c00>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7c2a00411c00>>, mixin_verb=('build',))
+[0.557s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.558s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.558s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.558s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.558s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.558s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.558s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/mustafa/hb_ws'
+[0.558s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.559s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.559s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.559s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.559s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.559s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.559s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.559s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.559s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.583s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.584s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.584s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.584s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.584s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.584s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.584s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.585s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.585s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.585s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.585s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.585s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.585s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.585s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.585s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.585s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.585s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.585s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.585s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.585s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.585s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.585s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion) by extensions ['ignore', 'ignore_ament_install']
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion) by extension 'ignore'
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion) by extension 'ignore_ament_install'
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion) by extensions ['colcon_pkg']
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion) by extension 'colcon_pkg'
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion) by extensions ['colcon_meta']
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion) by extension 'colcon_meta'
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion) by extensions ['ros']
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion) by extension 'ros'
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion) by extensions ['cmake', 'python']
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion) by extension 'cmake'
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion) by extension 'python'
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion) by extensions ['python_setup_py']
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion) by extension 'python_setup_py'
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/build) by extensions ['ignore', 'ignore_ament_install']
+[0.586s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/build) by extension 'ignore'
+[0.587s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/build) ignored
+[0.587s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/eyantrasim) by extensions ['ignore', 'ignore_ament_install']
+[0.587s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/eyantrasim) by extension 'ignore'
+[0.587s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/eyantrasim) by extension 'ignore_ament_install'
+[0.587s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/eyantrasim) by extensions ['colcon_pkg']
+[0.587s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/eyantrasim) by extension 'colcon_pkg'
+[0.587s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/eyantrasim) by extensions ['colcon_meta']
+[0.587s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/eyantrasim) by extension 'colcon_meta'
+[0.587s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/eyantrasim) by extensions ['ros']
+[0.587s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/eyantrasim) by extension 'ros'
+[0.596s] DEBUG:colcon.colcon_core.package_identification:Package 'src/eyrc-25-26-holo-battalion/eyantrasim' with type 'ros.ament_cmake' and name 'eyantrasim'
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/eyantrasim_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/eyantrasim_msgs) by extension 'ignore'
+[0.597s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/eyantrasim_msgs) by extension 'ignore_ament_install'
+[0.598s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/eyantrasim_msgs) by extensions ['colcon_pkg']
+[0.598s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/eyantrasim_msgs) by extension 'colcon_pkg'
+[0.598s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/eyantrasim_msgs) by extensions ['colcon_meta']
+[0.598s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/eyantrasim_msgs) by extension 'colcon_meta'
+[0.598s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/eyantrasim_msgs) by extensions ['ros']
+[0.598s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/eyantrasim_msgs) by extension 'ros'
+[0.599s] DEBUG:colcon.colcon_core.package_identification:Package 'src/eyrc-25-26-holo-battalion/eyantrasim_msgs' with type 'ros.ament_cmake' and name 'eyantrasim_msgs'
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_control) by extensions ['ignore', 'ignore_ament_install']
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_control) by extension 'ignore'
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_control) by extension 'ignore_ament_install'
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_control) by extensions ['colcon_pkg']
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_control) by extension 'colcon_pkg'
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_control) by extensions ['colcon_meta']
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_control) by extension 'colcon_meta'
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_control) by extensions ['ros']
+[0.600s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_control) by extension 'ros'
+[0.601s] DEBUG:colcon.colcon_core.package_identification:Package 'src/eyrc-25-26-holo-battalion/hb_control' with type 'ros.ament_cmake' and name 'hb_control'
+[0.601s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_description) by extensions ['ignore', 'ignore_ament_install']
+[0.601s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_description) by extension 'ignore'
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_description) by extension 'ignore_ament_install'
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_description) by extensions ['colcon_pkg']
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_description) by extension 'colcon_pkg'
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_description) by extensions ['colcon_meta']
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_description) by extension 'colcon_meta'
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_description) by extensions ['ros']
+[0.602s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_description) by extension 'ros'
+[0.603s] DEBUG:colcon.colcon_core.package_identification:Package 'src/eyrc-25-26-holo-battalion/hb_description' with type 'ros.ament_cmake' and name 'hb_description'
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_interfaces) by extension 'ignore'
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_interfaces) by extension 'ignore_ament_install'
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_interfaces) by extensions ['colcon_pkg']
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_interfaces) by extension 'colcon_pkg'
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_interfaces) by extensions ['colcon_meta']
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_interfaces) by extension 'colcon_meta'
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_interfaces) by extensions ['ros']
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/hb_interfaces) by extension 'ros'
+[0.605s] DEBUG:colcon.colcon_core.package_identification:Package 'src/eyrc-25-26-holo-battalion/hb_interfaces' with type 'ros.ament_cmake' and name 'hb_interfaces'
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/install) by extensions ['ignore', 'ignore_ament_install']
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/install) by extension 'ignore'
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/install) ignored
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/log) by extensions ['ignore', 'ignore_ament_install']
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/log) by extension 'ignore'
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(src/eyrc-25-26-holo-battalion/log) ignored
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(task_1b) by extensions ['ignore', 'ignore_ament_install']
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(task_1b) by extension 'ignore'
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(task_1b) by extension 'ignore_ament_install'
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(task_1b) by extensions ['colcon_pkg']
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(task_1b) by extension 'colcon_pkg'
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(task_1b) by extensions ['colcon_meta']
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(task_1b) by extension 'colcon_meta'
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(task_1b) by extensions ['ros']
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(task_1b) by extension 'ros'
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(task_1b) by extensions ['cmake', 'python']
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(task_1b) by extension 'cmake'
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(task_1b) by extension 'python'
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(task_1b) by extensions ['python_setup_py']
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(task_1b) by extension 'python_setup_py'
+[0.606s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.606s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.606s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.606s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.606s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.728s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.728s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.734s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 5 installed packages in /home/mustafa/hb_ws/install
+[0.737s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 338 installed packages in /opt/ros/humble
+[0.739s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.801s] Level 5:colcon.colcon_core.verb:set package 'eyantrasim' build argument 'cmake_args' from command line to 'None'
+[0.801s] Level 5:colcon.colcon_core.verb:set package 'eyantrasim' build argument 'cmake_target' from command line to 'None'
+[0.801s] Level 5:colcon.colcon_core.verb:set package 'eyantrasim' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.802s] Level 5:colcon.colcon_core.verb:set package 'eyantrasim' build argument 'cmake_clean_cache' from command line to 'False'
+[0.802s] Level 5:colcon.colcon_core.verb:set package 'eyantrasim' build argument 'cmake_clean_first' from command line to 'False'
+[0.802s] Level 5:colcon.colcon_core.verb:set package 'eyantrasim' build argument 'cmake_force_configure' from command line to 'False'
+[0.802s] Level 5:colcon.colcon_core.verb:set package 'eyantrasim' build argument 'ament_cmake_args' from command line to 'None'
+[0.802s] Level 5:colcon.colcon_core.verb:set package 'eyantrasim' build argument 'catkin_cmake_args' from command line to 'None'
+[0.802s] Level 5:colcon.colcon_core.verb:set package 'eyantrasim' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.802s] DEBUG:colcon.colcon_core.verb:Building package 'eyantrasim' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mustafa/hb_ws/build/eyantrasim', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mustafa/hb_ws/install/eyantrasim', 'merge_install': False, 'path': '/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/eyantrasim', 'symlink_install': False, 'test_result_base': None}
+[0.802s] Level 5:colcon.colcon_core.verb:set package 'eyantrasim_msgs' build argument 'cmake_args' from command line to 'None'
+[0.803s] Level 5:colcon.colcon_core.verb:set package 'eyantrasim_msgs' build argument 'cmake_target' from command line to 'None'
+[0.803s] Level 5:colcon.colcon_core.verb:set package 'eyantrasim_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.803s] Level 5:colcon.colcon_core.verb:set package 'eyantrasim_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.803s] Level 5:colcon.colcon_core.verb:set package 'eyantrasim_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.803s] Level 5:colcon.colcon_core.verb:set package 'eyantrasim_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.803s] Level 5:colcon.colcon_core.verb:set package 'eyantrasim_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.803s] Level 5:colcon.colcon_core.verb:set package 'eyantrasim_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.803s] Level 5:colcon.colcon_core.verb:set package 'eyantrasim_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.803s] DEBUG:colcon.colcon_core.verb:Building package 'eyantrasim_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mustafa/hb_ws/build/eyantrasim_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mustafa/hb_ws/install/eyantrasim_msgs', 'merge_install': False, 'path': '/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/eyantrasim_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.803s] Level 5:colcon.colcon_core.verb:set package 'hb_control' build argument 'cmake_args' from command line to 'None'
+[0.803s] Level 5:colcon.colcon_core.verb:set package 'hb_control' build argument 'cmake_target' from command line to 'None'
+[0.803s] Level 5:colcon.colcon_core.verb:set package 'hb_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.803s] Level 5:colcon.colcon_core.verb:set package 'hb_control' build argument 'cmake_clean_cache' from command line to 'False'
+[0.803s] Level 5:colcon.colcon_core.verb:set package 'hb_control' build argument 'cmake_clean_first' from command line to 'False'
+[0.803s] Level 5:colcon.colcon_core.verb:set package 'hb_control' build argument 'cmake_force_configure' from command line to 'False'
+[0.803s] Level 5:colcon.colcon_core.verb:set package 'hb_control' build argument 'ament_cmake_args' from command line to 'None'
+[0.803s] Level 5:colcon.colcon_core.verb:set package 'hb_control' build argument 'catkin_cmake_args' from command line to 'None'
+[0.803s] Level 5:colcon.colcon_core.verb:set package 'hb_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.803s] DEBUG:colcon.colcon_core.verb:Building package 'hb_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mustafa/hb_ws/build/hb_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mustafa/hb_ws/install/hb_control', 'merge_install': False, 'path': '/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/hb_control', 'symlink_install': False, 'test_result_base': None}
+[0.804s] Level 5:colcon.colcon_core.verb:set package 'hb_description' build argument 'cmake_args' from command line to 'None'
+[0.804s] Level 5:colcon.colcon_core.verb:set package 'hb_description' build argument 'cmake_target' from command line to 'None'
+[0.804s] Level 5:colcon.colcon_core.verb:set package 'hb_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.804s] Level 5:colcon.colcon_core.verb:set package 'hb_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.804s] Level 5:colcon.colcon_core.verb:set package 'hb_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.804s] Level 5:colcon.colcon_core.verb:set package 'hb_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.804s] Level 5:colcon.colcon_core.verb:set package 'hb_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.804s] Level 5:colcon.colcon_core.verb:set package 'hb_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.804s] Level 5:colcon.colcon_core.verb:set package 'hb_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.804s] DEBUG:colcon.colcon_core.verb:Building package 'hb_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mustafa/hb_ws/build/hb_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mustafa/hb_ws/install/hb_description', 'merge_install': False, 'path': '/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/hb_description', 'symlink_install': False, 'test_result_base': None}
+[0.805s] Level 5:colcon.colcon_core.verb:set package 'hb_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.805s] Level 5:colcon.colcon_core.verb:set package 'hb_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.805s] Level 5:colcon.colcon_core.verb:set package 'hb_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.805s] Level 5:colcon.colcon_core.verb:set package 'hb_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.805s] Level 5:colcon.colcon_core.verb:set package 'hb_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.805s] Level 5:colcon.colcon_core.verb:set package 'hb_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.805s] Level 5:colcon.colcon_core.verb:set package 'hb_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.805s] Level 5:colcon.colcon_core.verb:set package 'hb_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.805s] Level 5:colcon.colcon_core.verb:set package 'hb_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.805s] DEBUG:colcon.colcon_core.verb:Building package 'hb_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mustafa/hb_ws/build/hb_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mustafa/hb_ws/install/hb_interfaces', 'merge_install': False, 'path': '/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/hb_interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.805s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.809s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.811s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/eyantrasim' with build type 'ament_cmake'
+[0.812s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/eyantrasim'
+[0.819s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.819s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.819s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.832s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/eyantrasim_msgs' with build type 'ament_cmake'
+[0.834s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/eyantrasim_msgs'
+[0.835s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.835s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.845s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/hb_control' with build type 'ament_cmake'
+[0.845s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/hb_control'
+[0.847s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.847s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.858s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/hb_description' with build type 'ament_cmake'
+[0.858s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/hb_description'
+[0.860s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.860s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.872s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/hb_interfaces' with build type 'ament_cmake'
+[0.873s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/hb_interfaces'
+[0.874s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.874s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.893s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mustafa/hb_ws/build/eyantrasim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mustafa/hb_ws/build/eyantrasim -- -j12 -l12
+[0.904s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mustafa/hb_ws/build/eyantrasim_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mustafa/hb_ws/build/eyantrasim_msgs -- -j12 -l12
+[0.913s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mustafa/hb_ws/build/hb_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mustafa/hb_ws/build/hb_control -- -j12 -l12
+[0.933s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mustafa/hb_ws/build/hb_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mustafa/hb_ws/build/hb_description -- -j12 -l12
+[0.949s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mustafa/hb_ws/build/hb_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mustafa/hb_ws/build/hb_interfaces -- -j12 -l12
+[1.011s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mustafa/hb_ws/build/eyantrasim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mustafa/hb_ws/build/eyantrasim -- -j12 -l12
+[1.044s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mustafa/hb_ws/build/eyantrasim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mustafa/hb_ws/build/eyantrasim
+[1.055s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mustafa/hb_ws/build/hb_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mustafa/hb_ws/build/hb_control -- -j12 -l12
+[1.067s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mustafa/hb_ws/build/hb_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mustafa/hb_ws/build/hb_control
+[1.093s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mustafa/hb_ws/build/hb_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mustafa/hb_ws/build/hb_description -- -j12 -l12
+[1.094s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mustafa/hb_ws/build/hb_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mustafa/hb_ws/build/hb_description
+[1.100s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(eyantrasim)
+[1.104s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mustafa/hb_ws/build/eyantrasim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mustafa/hb_ws/build/eyantrasim
+[1.111s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim' for CMake module files
+[1.112s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim' for CMake config files
+[1.113s] Level 1:colcon.colcon_core.shell:create_environment_hook('eyantrasim', 'cmake_prefix_path')
+[1.114s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/hook/cmake_prefix_path.ps1'
+[1.118s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/hook/cmake_prefix_path.dsv'
+[1.119s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/hook/cmake_prefix_path.sh'
+[1.121s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim/lib'
+[1.126s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim/bin'
+[1.126s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim/lib/pkgconfig/eyantrasim.pc'
+[1.127s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim/lib/python3.10/site-packages'
+[1.127s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim/bin'
+[1.128s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/package.ps1'
+[1.130s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/package.dsv'
+[1.135s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/package.sh'
+[1.138s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/package.bash'
+[1.144s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/package.zsh'
+[1.153s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mustafa/hb_ws/install/eyantrasim/share/colcon-core/packages/eyantrasim)
+[1.156s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(eyantrasim)
+[1.156s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim' for CMake module files
+[1.157s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim' for CMake config files
+[1.158s] Level 1:colcon.colcon_core.shell:create_environment_hook('eyantrasim', 'cmake_prefix_path')
+[1.161s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/hook/cmake_prefix_path.ps1'
+[1.168s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/hook/cmake_prefix_path.dsv'
+[1.172s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/hook/cmake_prefix_path.sh'
+[1.180s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim/lib'
+[1.180s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim/bin'
+[1.180s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim/lib/pkgconfig/eyantrasim.pc'
+[1.181s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim/lib/python3.10/site-packages'
+[1.182s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim/bin'
+[1.184s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/package.ps1'
+[1.194s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/package.dsv'
+[1.197s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/package.sh'
+[1.200s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/package.bash'
+[1.203s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/package.zsh'
+[1.205s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mustafa/hb_ws/install/eyantrasim/share/colcon-core/packages/eyantrasim)
+[1.209s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(hb_control)
+[1.209s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_control' for CMake module files
+[1.216s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_control' for CMake config files
+[1.225s] Level 1:colcon.colcon_core.shell:create_environment_hook('hb_control', 'cmake_prefix_path')
+[1.225s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/hb_control/share/hb_control/hook/cmake_prefix_path.ps1'
+[1.228s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mustafa/hb_ws/install/hb_control/share/hb_control/hook/cmake_prefix_path.dsv'
+[1.235s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/hb_control/share/hb_control/hook/cmake_prefix_path.sh'
+[1.241s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_control/lib'
+[1.245s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_control/bin'
+[1.246s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_control/lib/pkgconfig/hb_control.pc'
+[1.247s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_control/lib/python3.10/site-packages'
+[1.248s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_control/bin'
+[1.250s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_control/share/hb_control/package.ps1'
+[1.255s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mustafa/hb_ws/install/hb_control/share/hb_control/package.dsv'
+[1.262s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_control/share/hb_control/package.sh'
+[1.266s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_control/share/hb_control/package.bash'
+[1.267s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mustafa/hb_ws/build/hb_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mustafa/hb_ws/build/hb_control
+[1.269s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_control/share/hb_control/package.zsh'
+[1.270s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mustafa/hb_ws/install/hb_control/share/colcon-core/packages/hb_control)
+[1.271s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(hb_control)
+[1.272s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_control' for CMake module files
+[1.273s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_control' for CMake config files
+[1.273s] Level 1:colcon.colcon_core.shell:create_environment_hook('hb_control', 'cmake_prefix_path')
+[1.273s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/hb_control/share/hb_control/hook/cmake_prefix_path.ps1'
+[1.276s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mustafa/hb_ws/install/hb_control/share/hb_control/hook/cmake_prefix_path.dsv'
+[1.278s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/hb_control/share/hb_control/hook/cmake_prefix_path.sh'
+[1.280s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_control/lib'
+[1.281s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_control/bin'
+[1.281s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_control/lib/pkgconfig/hb_control.pc'
+[1.281s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_control/lib/python3.10/site-packages'
+[1.281s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_control/bin'
+[1.282s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_control/share/hb_control/package.ps1'
+[1.283s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mustafa/hb_ws/install/hb_control/share/hb_control/package.dsv'
+[1.285s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_control/share/hb_control/package.sh'
+[1.286s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_control/share/hb_control/package.bash'
+[1.287s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_control/share/hb_control/package.zsh'
+[1.287s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mustafa/hb_ws/install/hb_control/share/colcon-core/packages/hb_control)
+[1.289s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(hb_description)
+[1.289s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_description' for CMake module files
+[1.291s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mustafa/hb_ws/build/hb_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mustafa/hb_ws/build/hb_description
+[1.294s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_description' for CMake config files
+[1.295s] Level 1:colcon.colcon_core.shell:create_environment_hook('hb_description', 'cmake_prefix_path')
+[1.296s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/hb_description/share/hb_description/hook/cmake_prefix_path.ps1'
+[1.299s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mustafa/hb_ws/install/hb_description/share/hb_description/hook/cmake_prefix_path.dsv'
+[1.300s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/hb_description/share/hb_description/hook/cmake_prefix_path.sh'
+[1.301s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_description/lib'
+[1.301s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_description/bin'
+[1.301s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_description/lib/pkgconfig/hb_description.pc'
+[1.302s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_description/lib/python3.10/site-packages'
+[1.302s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_description/bin'
+[1.303s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_description/share/hb_description/package.ps1'
+[1.305s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mustafa/hb_ws/install/hb_description/share/hb_description/package.dsv'
+[1.306s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_description/share/hb_description/package.sh'
+[1.307s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_description/share/hb_description/package.bash'
+[1.307s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_description/share/hb_description/package.zsh'
+[1.308s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mustafa/hb_ws/install/hb_description/share/colcon-core/packages/hb_description)
+[1.310s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(hb_description)
+[1.311s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_description' for CMake module files
+[1.312s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_description' for CMake config files
+[1.312s] Level 1:colcon.colcon_core.shell:create_environment_hook('hb_description', 'cmake_prefix_path')
+[1.313s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/hb_description/share/hb_description/hook/cmake_prefix_path.ps1'
+[1.313s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mustafa/hb_ws/install/hb_description/share/hb_description/hook/cmake_prefix_path.dsv'
+[1.314s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/hb_description/share/hb_description/hook/cmake_prefix_path.sh'
+[1.316s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_description/lib'
+[1.317s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_description/bin'
+[1.317s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_description/lib/pkgconfig/hb_description.pc'
+[1.317s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_description/lib/python3.10/site-packages'
+[1.318s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_description/bin'
+[1.318s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_description/share/hb_description/package.ps1'
+[1.319s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mustafa/hb_ws/install/hb_description/share/hb_description/package.dsv'
+[1.321s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_description/share/hb_description/package.sh'
+[1.323s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_description/share/hb_description/package.bash'
+[1.327s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_description/share/hb_description/package.zsh'
+[1.329s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mustafa/hb_ws/install/hb_description/share/colcon-core/packages/hb_description)
+[1.928s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mustafa/hb_ws/build/eyantrasim_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mustafa/hb_ws/build/eyantrasim_msgs -- -j12 -l12
+[1.932s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mustafa/hb_ws/build/eyantrasim_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mustafa/hb_ws/build/eyantrasim_msgs
+[1.938s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mustafa/hb_ws/build/hb_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mustafa/hb_ws/build/hb_interfaces -- -j12 -l12
+[1.943s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mustafa/hb_ws/build/hb_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mustafa/hb_ws/build/hb_interfaces
+[2.091s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(hb_interfaces)
+[2.092s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_interfaces' for CMake module files
+[2.102s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_interfaces' for CMake config files
+[2.109s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mustafa/hb_ws/build/hb_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mustafa/hb_ws/build/hb_interfaces
+[2.110s] Level 1:colcon.colcon_core.shell:create_environment_hook('hb_interfaces', 'cmake_prefix_path')
+[2.112s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/hook/cmake_prefix_path.ps1'
+[2.114s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/hook/cmake_prefix_path.dsv'
+[2.115s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/hook/cmake_prefix_path.sh'
+[2.117s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_interfaces/lib'
+[2.117s] Level 1:colcon.colcon_core.shell:create_environment_hook('hb_interfaces', 'ld_library_path_lib')
+[2.118s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/hook/ld_library_path_lib.ps1'
+[2.118s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/hook/ld_library_path_lib.dsv'
+[2.119s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/hook/ld_library_path_lib.sh'
+[2.119s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_interfaces/bin'
+[2.119s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_interfaces/lib/pkgconfig/hb_interfaces.pc'
+[2.119s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_interfaces/lib/python3.10/site-packages'
+[2.119s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_interfaces/bin'
+[2.120s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/package.ps1'
+[2.121s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/package.dsv'
+[2.122s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/package.sh'
+[2.123s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/package.bash'
+[2.124s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/package.zsh'
+[2.124s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mustafa/hb_ws/install/hb_interfaces/share/colcon-core/packages/hb_interfaces)
+[2.125s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(hb_interfaces)
+[2.126s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_interfaces' for CMake module files
+[2.127s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_interfaces' for CMake config files
+[2.127s] Level 1:colcon.colcon_core.shell:create_environment_hook('hb_interfaces', 'cmake_prefix_path')
+[2.128s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/hook/cmake_prefix_path.ps1'
+[2.129s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/hook/cmake_prefix_path.dsv'
+[2.131s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/hook/cmake_prefix_path.sh'
+[2.135s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_interfaces/lib'
+[2.136s] Level 1:colcon.colcon_core.shell:create_environment_hook('hb_interfaces', 'ld_library_path_lib')
+[2.137s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/hook/ld_library_path_lib.ps1'
+[2.139s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/hook/ld_library_path_lib.dsv'
+[2.141s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/hook/ld_library_path_lib.sh'
+[2.143s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_interfaces/bin'
+[2.143s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_interfaces/lib/pkgconfig/hb_interfaces.pc'
+[2.144s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_interfaces/lib/python3.10/site-packages'
+[2.144s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/hb_interfaces/bin'
+[2.146s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/package.ps1'
+[2.148s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/package.dsv'
+[2.150s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/package.sh'
+[2.151s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/package.bash'
+[2.153s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/hb_interfaces/share/hb_interfaces/package.zsh'
+[2.154s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mustafa/hb_ws/install/hb_interfaces/share/colcon-core/packages/hb_interfaces)
+[2.158s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(eyantrasim_msgs)
+[2.160s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim_msgs' for CMake module files
+[2.161s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mustafa/hb_ws/build/eyantrasim_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mustafa/hb_ws/build/eyantrasim_msgs
+[2.162s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim_msgs' for CMake config files
+[2.162s] Level 1:colcon.colcon_core.shell:create_environment_hook('eyantrasim_msgs', 'cmake_prefix_path')
+[2.163s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/hook/cmake_prefix_path.ps1'
+[2.165s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/hook/cmake_prefix_path.dsv'
+[2.168s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/hook/cmake_prefix_path.sh'
+[2.170s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim_msgs/lib'
+[2.170s] Level 1:colcon.colcon_core.shell:create_environment_hook('eyantrasim_msgs', 'ld_library_path_lib')
+[2.170s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/hook/ld_library_path_lib.ps1'
+[2.171s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/hook/ld_library_path_lib.dsv'
+[2.172s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/hook/ld_library_path_lib.sh'
+[2.173s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim_msgs/bin'
+[2.173s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim_msgs/lib/pkgconfig/eyantrasim_msgs.pc'
+[2.173s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim_msgs/lib/python3.10/site-packages'
+[2.174s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim_msgs/bin'
+[2.174s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/package.ps1'
+[2.175s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/package.dsv'
+[2.175s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/package.sh'
+[2.176s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/package.bash'
+[2.176s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/package.zsh'
+[2.176s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mustafa/hb_ws/install/eyantrasim_msgs/share/colcon-core/packages/eyantrasim_msgs)
+[2.177s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(eyantrasim_msgs)
+[2.177s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim_msgs' for CMake module files
+[2.178s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim_msgs' for CMake config files
+[2.179s] Level 1:colcon.colcon_core.shell:create_environment_hook('eyantrasim_msgs', 'cmake_prefix_path')
+[2.180s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/hook/cmake_prefix_path.ps1'
+[2.181s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/hook/cmake_prefix_path.dsv'
+[2.182s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/hook/cmake_prefix_path.sh'
+[2.184s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim_msgs/lib'
+[2.184s] Level 1:colcon.colcon_core.shell:create_environment_hook('eyantrasim_msgs', 'ld_library_path_lib')
+[2.185s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/hook/ld_library_path_lib.ps1'
+[2.186s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/hook/ld_library_path_lib.dsv'
+[2.187s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/hook/ld_library_path_lib.sh'
+[2.188s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim_msgs/bin'
+[2.188s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim_msgs/lib/pkgconfig/eyantrasim_msgs.pc'
+[2.188s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim_msgs/lib/python3.10/site-packages'
+[2.189s] Level 1:colcon.colcon_core.environment:checking '/home/mustafa/hb_ws/install/eyantrasim_msgs/bin'
+[2.190s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/package.ps1'
+[2.192s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/package.dsv'
+[2.193s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/package.sh'
+[2.194s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/package.bash'
+[2.194s] INFO:colcon.colcon_core.shell:Creating package script '/home/mustafa/hb_ws/install/eyantrasim_msgs/share/eyantrasim_msgs/package.zsh'
+[2.195s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mustafa/hb_ws/install/eyantrasim_msgs/share/colcon-core/packages/eyantrasim_msgs)
+[2.195s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.196s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.196s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.196s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.217s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.217s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.217s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.256s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.258s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mustafa/hb_ws/install/local_setup.ps1'
+[2.261s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/mustafa/hb_ws/install/_local_setup_util_ps1.py'
+[2.264s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mustafa/hb_ws/install/setup.ps1'
+[2.266s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mustafa/hb_ws/install/local_setup.sh'
+[2.267s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/mustafa/hb_ws/install/_local_setup_util_sh.py'
+[2.269s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mustafa/hb_ws/install/setup.sh'
+[2.271s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mustafa/hb_ws/install/local_setup.bash'
+[2.272s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mustafa/hb_ws/install/setup.bash'
+[2.276s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mustafa/hb_ws/install/local_setup.zsh'
+[2.279s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mustafa/hb_ws/install/setup.zsh'

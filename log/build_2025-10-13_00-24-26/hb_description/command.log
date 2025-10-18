@@ -1,0 +1,6 @@
+Invoking command in '/home/mustafa/hb_ws/build/hb_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/hb_description -DCMAKE_INSTALL_PREFIX=/home/mustafa/hb_ws/install/hb_description
+Invoked command in '/home/mustafa/hb_ws/build/hb_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/mustafa/hb_ws/src/eyrc-25-26-holo-battalion/hb_description -DCMAKE_INSTALL_PREFIX=/home/mustafa/hb_ws/install/hb_description
+Invoking command in '/home/mustafa/hb_ws/build/hb_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mustafa/hb_ws/build/hb_description -- -j12 -l12
+Invoked command in '/home/mustafa/hb_ws/build/hb_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mustafa/hb_ws/build/hb_description -- -j12 -l12
+Invoking command in '/home/mustafa/hb_ws/build/hb_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mustafa/hb_ws/build/hb_description
+Invoked command in '/home/mustafa/hb_ws/build/hb_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mustafa/hb_ws/build/hb_description

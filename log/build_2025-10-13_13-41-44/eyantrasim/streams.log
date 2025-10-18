@@ -1,0 +1,25 @@
+[0.012s] Invoking command in '/home/mustafa/hb_ws/build/eyantrasim': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/mustafa/hb_ws/build/eyantrasim -- -j12 -l12
+[0.043s] Invoked command in '/home/mustafa/hb_ws/build/eyantrasim' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/mustafa/hb_ws/build/eyantrasim -- -j12 -l12
+[0.051s] Invoking command in '/home/mustafa/hb_ws/build/eyantrasim': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/mustafa/hb_ws/build/eyantrasim
+[0.056s] -- Install configuration: ""
+[0.057s] -- Up-to-date: /home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/launch
+[0.057s] -- Up-to-date: /home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/launch/task1a_submission.launch.py
+[0.057s] -- Up-to-date: /home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/launch/sim.launch.py
+[0.057s] -- Up-to-date: /home/mustafa/hb_ws/install/eyantrasim/lib/eyantrasim/eyantrasim_node
+[0.057s] -- Up-to-date: /home/mustafa/hb_ws/install/eyantrasim/lib/eyantrasim/sim_control.py
+[0.057s] -- Up-to-date: /home/mustafa/hb_ws/install/eyantrasim/share/ament_index/resource_index/package_run_dependencies/eyantrasim
+[0.057s] -- Up-to-date: /home/mustafa/hb_ws/install/eyantrasim/share/ament_index/resource_index/parent_prefix_path/eyantrasim
+[0.057s] -- Up-to-date: /home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/environment/ament_prefix_path.sh
+[0.057s] -- Up-to-date: /home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/environment/ament_prefix_path.dsv
+[0.057s] -- Up-to-date: /home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/environment/path.sh
+[0.057s] -- Up-to-date: /home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/environment/path.dsv
+[0.057s] -- Up-to-date: /home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/local_setup.bash
+[0.057s] -- Up-to-date: /home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/local_setup.sh
+[0.057s] -- Up-to-date: /home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/local_setup.zsh
+[0.057s] -- Up-to-date: /home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/local_setup.dsv
+[0.057s] -- Installing: /home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/package.dsv
+[0.060s] -- Up-to-date: /home/mustafa/hb_ws/install/eyantrasim/share/ament_index/resource_index/packages/eyantrasim
+[0.061s] -- Up-to-date: /home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/cmake/eyantrasimConfig.cmake
+[0.061s] -- Up-to-date: /home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/cmake/eyantrasimConfig-version.cmake
+[0.061s] -- Up-to-date: /home/mustafa/hb_ws/install/eyantrasim/share/eyantrasim/package.xml
+[0.062s] Invoked command in '/home/mustafa/hb_ws/build/eyantrasim' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/mustafa/hb_ws/build/eyantrasim
